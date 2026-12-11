@@ -1,7 +1,13 @@
 {
-  "latest": "v6.0.0",
-  "latestVersion": "v6.0.0",
+  "latest": "v6.1.0",
+  "latestVersion": "v6.1.0",
   "versions": [
+    {
+      "label": "v6.1.0",
+      "path": "v6.1.0",
+      "prerelease": false,
+      "version": "v6.1.0"
+    },
     {
       "label": "v6.0.0",
       "path": "v6.0.0",
